@@ -112,7 +112,7 @@ document.getElementById('formTime').value=Date.now();
 
 // Conference Gallery
 let confIdx=0;
-const confTotal=12;
+const confTotal=13;
 const confTrack=document.getElementById('confTrack');
 const confDots=document.querySelectorAll('.conf-dot');
 
